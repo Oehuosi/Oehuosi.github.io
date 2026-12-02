@@ -7,7 +7,7 @@ author: taot
 ---
 
 
-项目代码：[GRU](https://github.com/Taot-chen/hand-craft-llm/tree/main/src/python/GRU)
+项目代码：[GRU](https://github.com/Oehuosi/hand-craft-llm/tree/main/src/python/GRU)
 
 
 ## 1 GRU——门控循环单元

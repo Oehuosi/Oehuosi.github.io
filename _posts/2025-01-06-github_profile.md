@@ -12,12 +12,12 @@ Github 关于主页定制的说明文档：[Setting up and managing your GitHub 
 
 在 GitHub 上新建一个仓库，仓库名和自己 Github 用户名相同，然后添加一个 README.md 自述文件，在该文件里添加信息即可。
 
-这是我的仓库：https://github.com/Taot-chen/Taot-chen
+这是我的仓库：https://github.com/Oehuosi/Oehuosi
 
 仓库建好后，添加一个 README.md 文件，此时可以看到右上角有个提示：
 
 ```bash
-Taot-chen/Taot-chen is a special repository.
+Oehuosi/Oehuosi is a special repository.
 
 Its README.md will appear on your public profile.
 ```
@@ -40,7 +40,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码，`?username=`​ 的值修改为 GitHub 用户名：
 ```bash
-![Taot's GitHub stats](https://github-readme-stats.vercel.app/api?username=Taot-chen)
+![Taot's GitHub stats](https://github-readme-stats.vercel.app/api?username=Oehuosi)
 ```
 显示图标、主题样式等配置可以参考官网文档。
 
@@ -53,7 +53,7 @@ Its README.md will appear on your public profile.
 * 项目地址：[github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 * 使用：在 README 文件中添加如下代码，`?username=`​ 的值修改为 GitHub 用户名：
 ```bash
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Taot-chen&size_weight=0.5&count_weight=0.5&langs_count=8)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Oehuosi&size_weight=0.5&count_weight=0.5&langs_count=8)
 ```
 
 * 效果：
@@ -66,12 +66,12 @@ Its README.md will appear on your public profile.
 * 项目地址：[github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 * 使用：在 README 文件中添加如下代码，`?username=`​ 的值修改为 GitHub 用户名，`href` 的值改为对应 github 项目的地址：
 ```bash
-<a href="https://github.com/Taot-chen/Taot-chen.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Taot-chen&repo=Taot-chen.github.io&theme=default" />
+<a href="https://github.com/Oehuosi/Oehuosi.github.io">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Oehuosi&repo=Oehuosi.github.io&theme=default" />
 
 
-<a href="https://github.com/Taot-chen/raspberrypi_dl">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Taot-chen&repo=raspberrypi_dl&theme=default" />
+<a href="https://github.com/Oehuosi/raspberrypi_dl">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Oehuosi&repo=raspberrypi_dl&theme=default" />
 ```
 
 * 效果：
@@ -88,7 +88,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码，`?username=`​ 的值修改为 GitHub 用户名：
 ```bash
-[![trophy](https://github-profile-trophy.vercel.app/?username=Taot-chen&row=1&margin-w=10&theme=dark_lover)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=Oehuosi&row=1&margin-w=10&theme=dark_lover)](https://github.com/ryo-ma/github-profile-trophy)
 ```
 
 * 效果：
@@ -121,7 +121,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码，`page_id=`​ 的值修改为 GitHub 用户名：
 ```bash
-![visitors](https://visitor-badge.glitch.me/badge?page_id=Taot-chen&left_color=green&right_color=red)
+![visitors](https://visitor-badge.glitch.me/badge?page_id=Oehuosi&left_color=green&right_color=red)
 ```
 
 * 效果：
@@ -136,7 +136,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码,`?username=`​ 的值修改为 GitHub 用户名：
 ```bash
-![Taot's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Taot-chen&theme=xcode)
+![Taot's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Oehuosi&theme=xcode)
 ```
 
 * 效果：
@@ -153,7 +153,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码,`?username=`​ 的值修改为 GitHub 用户名：
 ```bash
-![Taot's GitHub stats](https://github-immortality.vercel.app/api?username=Taot-chen)
+![Taot's GitHub stats](https://github-immortality.vercel.app/api?username=Oehuosi)
 ```
 
 
@@ -165,7 +165,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码,`?username=`​ 的值修改为 GitHub 用户名：
 ```bash
-![GitHub Streak](https://streak-stats.demolab.com/?user=Taot-chen)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Oehuosi)
 ```
 
 #### 2.10 社交统计
@@ -176,7 +176,7 @@ Its README.md will appear on your public profile.
 
 * 使用：在 README 文件中添加如下代码,`username=`​ 的值为那个网站的用户名：
 ```bash
-![](https://stats.justsong.cn/api/csdn?username=Taot-chen&cn=true)
+![](https://stats.justsong.cn/api/csdn?username=Oehuosi&cn=true)
 ```
 
 
@@ -269,9 +269,9 @@ jobs:
 * 将下列代码复制到 Markdown 内，将用户名部分替换成自己的，并提交
 ```bash
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taot-chen/Taot-chen/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Taot-chen/Taot-chen/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Taot-chen/Taot-chen/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Oehuosi/Oehuosi/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Oehuosi/Oehuosi/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Oehuosi/Oehuosi/output/github-contribution-grid-snake.svg">
 </picture>
 ```
 
@@ -310,7 +310,7 @@ jobs:
           - name: Pull in blog's posts
             uses: gautamkrishnar/blog-post-workflow@v1
             with:
-              feed_list: "https://taot-chen.github.io/rss.xml"
+              feed_list: "https://oehuosi.github.io/feed.xml"
     ```
   
   * 然后在自述文件输入这些内容，程序会自动抓取文章标题、链接等并替换这两个注释：
@@ -385,7 +385,7 @@ jobs:
 * 报错解决：
 ```bash
 remote: Permission to mthsBelloni/mthsBelloni.git denied to github-actions[bot].
-fatal: unable to access 'https://github.com/Taot-chen/Taot-chen/': The requested URL returned error: 403
+fatal: unable to access 'https://github.com/Oehuosi/Oehuosi/': The requested URL returned error: 403
 Error: Process completed with exit code 128.
 ```
 大概率是因为没有配置 actions 的写权限，导致无​法写入 svg 文件。添加权限即可：

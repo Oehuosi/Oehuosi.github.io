@@ -23,7 +23,7 @@ PyPI (Python Package Index) 是 python 官方的第三方库的仓库，所有�
 
 ### 1 包源代码开发
 
-包的功能可以使各种各样的，关于包的源代码编写就不过多阐述，这里就只是写了一个件简单的例子，用来输出`Hello Pypi`。项目工程地址：https://github.com/Taot-chen/hellopypi/tree/main
+包的功能可以使各种各样的，关于包的源代码编写就不过多阐述，这里就只是写了一个件简单的例子，用来输出`Hello Pypi`。项目工程地址：https://github.com/Oehuosi/hellopypi/tree/main
 
 #### 1.1 创建项目必须文件
 
@@ -92,7 +92,7 @@ from setuptools import find_packages, setup, Command
 # Package meta-data.
 NAME = 'hellopypi'
 DESCRIPTION = 'print Hello Pypi in terminal.'
-URL = 'https://github.com/Taot-chen/hellopypi'
+URL = 'https://github.com/Oehuosi/hellopypi'
 EMAIL = 'oehuosi@foxmail.com'
 AUTHOR = 'oehuosi'
 REQUIRES_PYTHON = '>=3.6.0'

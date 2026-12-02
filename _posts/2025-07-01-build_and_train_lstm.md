@@ -8,7 +8,7 @@ author: taot
 
 
 
-项目代码：[LSTM](https://github.com/Taot-chen/hand-craft-llm/tree/main/src/python/LSTM)
+项目代码：[LSTM](https://github.com/Oehuosi/hand-craft-llm/tree/main/src/python/LSTM)
 
 ## 1 LSTM 原理
 

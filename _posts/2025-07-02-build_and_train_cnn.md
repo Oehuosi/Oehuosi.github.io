@@ -7,7 +7,7 @@ author: taot
 ---
 
 
-项目代码：[build_and_train_cnn](https://github.com/Taot-chen/hand-craft-llm/tree/main/src/python/CNN)
+项目代码：[build_and_train_cnn](https://github.com/Oehuosi/hand-craft-llm/tree/main/src/python/CNN)
 
 ## 1 卷积神经网络 CNN 原理
 

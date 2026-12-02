@@ -8,7 +8,7 @@ author: taot
 
 ## 基于mobilenet_v2自训练手语识别模型
 
-github 项目地址：https://github.com/Taot-chen/raspberrypi_dl
+github 项目地址：https://github.com/Oehuosi/raspberrypi_dl
 
 ### 1 数据集
 

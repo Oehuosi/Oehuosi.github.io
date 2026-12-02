@@ -10,7 +10,7 @@ author: taot
 
 ## 1 介绍
 
-  博客整体效果。在线预览我的博客：https://taot-chen.github.io
+  博客整体效果。在线预览我的博客：https://oehuosi.github.io
 
   * 支持特性
     * 简约风格博客
@@ -54,7 +54,7 @@ author: taot
           email: 1624024615@qq.com
           facebook:
           flickr:
-          github: Taot-chen
+          github: Oehuosi
           googleplus: # anything in your profile username that comes after plus.google.com/
           instagram:
           linkedin:

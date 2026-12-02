@@ -153,7 +153,7 @@ pkg install python
 pkg install python2
 
 # clone kali os 相关资源
-git clone git@github.com:Taot-chen/kali_install.git
+git clone git@github.com:Oehuosi/kali_install.git
 cd kali_install/install_kali/
 
 # 给脚本添加执行权限

@@ -21,7 +21,7 @@ python3 -m pip install matplotlib
 
 ### 1 训练代码
 
-这里通过自己生成随机数据集，来训练一个简单的一维 CNN 模型。github地址：https://github.com/Taot-chen/raspberrypi_dl
+这里通过自己生成随机数据集，来训练一个简单的一维 CNN 模型。github地址：https://github.com/Oehuosi/raspberrypi_dl
 项目结构：
 ```bash
 .

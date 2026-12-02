@@ -8,7 +8,7 @@ author: taot
 
 
 
-项目代码：[build_and_train_rnn](https://github.com/Taot-chen/hand-craft-llm/tree/main/src/python/RNN)
+项目代码：[build_and_train_rnn](https://github.com/Oehuosi/hand-craft-llm/tree/main/src/python/RNN)
 
 
 ## 1 循环神经网络模型 RNN

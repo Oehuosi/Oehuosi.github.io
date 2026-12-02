@@ -8,7 +8,7 @@ author: taot
 
 ## 从零搭建并训练一个大语言模型
 
-项目代码：[build_and_train_llm](https://github.com/Taot-chen/hand-craft-llm/tree/main/src/python/build_and_train_llm)
+项目代码：[build_and_train_llm](https://github.com/Oehuosi/hand-craft-llm/tree/main/src/python/build_and_train_llm)
 
 
 从零开始搭建并训练一个大语言模型主要工作：

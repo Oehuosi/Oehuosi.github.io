@@ -8,7 +8,7 @@ author: taot
 
 ## 从零搭建 Transformer
 
-项目代码：[build_transformer](https://github.com/Taot-chen/hand-craft-llm/tree/main/src/python/build_transformer)
+项目代码：[build_transformer](https://github.com/Oehuosi/hand-craft-llm/tree/main/src/python/build_transformer)
 
 
 在CV领域中，CNN（卷积神经网络）具有统治地位，但是很长一段时间，在自然语言处理领域，RNN（循环神经网络）、LSTM（长短期记忆递归神经网络）占据了主流地位。作为针对序列建模的模型，RNN、LSTM 在以序列为主要呈现形式的 NLP 任务上展现出远超 CNN 的卓越性能。但是RNN、LSTM 也存在明显的缺陷：
