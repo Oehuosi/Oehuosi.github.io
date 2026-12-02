@@ -16,6 +16,6 @@ permalink: /about/
 
 ## 联系我
 
-* GitHub：https://github.com/Taot-chen
+* GitHub：https://github.com/Oehuosi
 
 * Email：oehuosi@foxmail.com
